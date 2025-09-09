@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Peyton Lawson
+# Peyton Lawson
 
 Full-stack developer | Former Coast Guard Officer | Cloud Application Enthusiast  
 
@@ -6,12 +6,12 @@ Full-stack developer | Former Coast Guard Officer | Cloud Application Enthusiast
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 I am a full-stack developer with experience in **C#**, **Python**, and **Cloud Development**. I enjoy building applications that solve real-world problems, exploring new technologies, and combining my passions for code and sports.  
 
-- 🔭 Currently working on cloud-native applications  
-- 🌱 Learning more about AI/ML integration in web apps  
-- 💬 Ask me about Python, C#, or project deployment  
+- Currently working on cloud-native applications  
+- Learning more about AI/ML integration in web apps  
+- Ask me about Python, C#, or project deployment  
 
 ---
 
