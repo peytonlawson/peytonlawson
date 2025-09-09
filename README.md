@@ -33,7 +33,7 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 ---
 
 ## 🏆 GitHub Stats
-![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
+![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=peytonlawson&show_icons=true&theme=radical)
 
 ---
 
