@@ -15,17 +15,17 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 
 ---
 
-## 🏆 GitHub Stats
-![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
-
----
-
 ## 🚀 Featured Projects
 | Project | Description |
 | ------- | ----------- |
 | [ProjectOne](https://github.com/peytonlawson/NFLsurvivorpool) | A fully-automated NFL Survivor Pool App built in Google Sheets and Apps Script |
 | [ProjectTwo](https://github.com/peytonlawson/fantasy_football_app) | A Python-based fantasy football player comparision tool |
 | [ProjectThree](https://github.com/peytonlawson/Github-Poll-Bot) | A simple GitHub Poll Bot built out in Python |
+
+---
+
+## 🏆 GitHub Stats
+![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
 
 ---
 
