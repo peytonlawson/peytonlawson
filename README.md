@@ -39,7 +39,7 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 
 ## 📫 Contact Me
 - Email: peyton.e.lawson@gmail.com
-- LinkedIn: [Your Profile](https://www.linkedin.com/in/peyton-e-lawson/)  
+- LinkedIn: [My Profile](https://www.linkedin.com/in/peyton-e-lawson/)  
 
 ---
 
