@@ -18,14 +18,9 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 ## 🚀 Featured Projects
 | Project | Description |
 | ------- | ----------- |
-| [ProjectOne](https://github.com/peytonlawson/NFLsurvivorpool) | A fully-automated NFL Survivor Pool App built in Google Sheets and Apps Script |
-| [ProjectTwo](https://github.com/peytonlawson/fantasy_football_app) | A Python-based fantasy football player comparision tool |
-| [ProjectThree](https://github.com/peytonlawson/Github-Poll-Bot) | A simple GitHub Poll Bot built out in Python |
-
----
-
-## 🏆 GitHub Stats
-![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
+| [NFL Survivor App](https://github.com/peytonlawson/NFLsurvivorpool) | A fully-automated NFL Survivor Pool App built in Google Sheets and Apps Script |
+| [Fantasy Football Tool](https://github.com/peytonlawson/fantasy_football_app) | A Python-based fantasy football player comparision tool |
+| [Github Poll Bot](https://github.com/peytonlawson/Github-Poll-Bot) | A simple GitHub Poll Bot built out in Python |
 
 ---
 
@@ -34,6 +29,11 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+
+---
+
+## 🏆 GitHub Stats
+![Peyton's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
 
 ---
 
