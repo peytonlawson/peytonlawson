@@ -18,6 +18,7 @@ I am a full-stack developer with experience in **C#**, **Python**, and **Cloud D
 ## 🚀 Featured Projects
 | Project | Description |
 | ------- | ----------- |
+| [F1 Race Strategy Simulator](https://github.com/peytonlawson/RaceStrategySimulator) | Models lap times through a race based on tire degradation, pit stops, and driving style|
 | [NFL Survivor App](https://github.com/peytonlawson/NFLsurvivorpool) | A fully-automated NFL Survivor Pool App built in Google Sheets and Apps Script |
 | [Fantasy Football Tool](https://github.com/peytonlawson/fantasy_football_app) | A Python-based fantasy football player comparision tool |
 | [Github Poll Bot](https://github.com/peytonlawson/Github-Poll-Bot) | A simple GitHub Poll Bot built out in Python |
